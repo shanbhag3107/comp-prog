@@ -1,0 +1,17 @@
+<h2><a href="https://codeforces.com/contest/996/problem/A" target="_blank" rel="noopener noreferrer">996A — Hit the Lottery</a></h2>
+
+| | |
+|---|---|
+| **Difficulty** | 800 |
+| **Language** | C++23 (GCC 14-64, msys2) |
+| **Verdict** | ✅ Accepted |
+| **Problem Link** | [Codeforces 996A](https://codeforces.com/contest/996/problem/A) |
+
+## Topics
+`dp` `greedy`
+
+---
+
+## Problem Statement
+
+<div class="header"><div class="title">A. Hit the Lottery</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>Allen has a LOT of money. He has $$$n$$$ dollars in the bank. For security reasons, he wants to withdraw it in cash (we will not disclose the reasons here). The denominations for dollar bills are $$$1$$$, $$$5$$$, $$$10$$$, $$$20$$$, $$$100$$$. What is the minimum number of bills Allen could receive after withdrawing his entire balance?</p></div><div class="input-specification"><div class="section-title">Input</div><p>The first and only line of input contains a single integer $$$n$$$ ($$$1 \le n \le 10^9$$$).</p></div><div class="output-specification"><div class="section-title">Output</div><p>Output the minimum number of bills that Allen could receive.</p></div><div class="sample-tests"><div class="section-title">Examples</div><div class="sample-test"><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id004728581593205634" id="id009286409327119447" class="input-output-copier">Copy</div></div><pre id="id004728581593205634">125<br></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id0020002989144755345" id="id005901904999289531" class="input-output-copier">Copy</div></div><pre id="id0020002989144755345">3<br></pre></div><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id009878030523163038" id="id006484256584465602" class="input-output-copier">Copy</div></div><pre id="id009878030523163038">43<br></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id0024550695779484655" id="id0043053438739094274" class="input-output-copier">Copy</div></div><pre id="id0024550695779484655">5<br></pre></div><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id007993706603406461" id="id006371862775824058" class="input-output-copier">Copy</div></div><pre id="id007993706603406461">1000000000<br></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id009697647565224259" id="id004875834015840135" class="input-output-copier">Copy</div></div><pre id="id009697647565224259">10000000<br></pre></div></div></div><div class="note"><div class="section-title">Note</div><p>In the first sample case, Allen can withdraw this with a $$$100$$$ dollar bill, a $$$20$$$ dollar bill, and a $$$5$$$ dollar bill. There is no way for Allen to receive $$$125$$$ dollars in one or two bills.</p><p>In the second sample case, Allen can withdraw two $$$20$$$ dollar bills and three $$$1$$$ dollar bills.</p><p>In the third sample case, Allen can withdraw $$$100000000$$$ (ten million!) $$$100$$$ dollar bills.</p></div>
