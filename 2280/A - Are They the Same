@@ -1,38 +1,234 @@
-<h2><a href="https://codeforces.com/contest/2280/problem/A" target="_blank" rel="noopener noreferrer">2280A — Are They the Same?</a></h2>
-
-| | |
-|---|---|
-| **Difficulty** | Unrated |
-| **Language** | C++23 (GCC 14-64, msys2) |
-| **Verdict** | ✅ Accepted |
-| **Problem Link** | [Codeforces 2280A](https://codeforces.com/contest/2280/problem/A) |
-
-## Topics
-`brute force` `implementation`
-
----
-
-## Problem Statement
-
-<div class="header"><div class="title">A. Are They the Same?</div><div class="time-limit"><div class="property-title">time limit per test</div>1 second</div><div class="memory-limit"><div class="property-title">memory limit per test</div>256 megabytes</div><div class="input-file input-standard"><div class="property-title">input</div>standard input</div><div class="output-file output-standard"><div class="property-title">output</div>standard output</div></div><div><p>  </p><p>You are given two integer arrays $$$a$$$ and $$$b$$$, each of length $$$n$$$. Furthermore, you are given an integer $$$k$$$.</p><p>You are allowed to perform any of the following operations <span class="tex-font-style-bf">zero or more times</span>: </p><ul> <li> Choose an index $$$i$$$ ($$$1\le i\le n$$$) and set $$$a[i] := 2\cdot a[i] + k$$$. </li><li> Choose an index $$$i$$$ ($$$1\le i\le n$$$) and set $$$a[i] := a[i] + 2$$$. </li><li> Choose an index $$$i$$$ ($$$1\le i\le n$$$) and set $$$a[i] := a[i] - 2$$$. </li></ul><p>Determine if there is a way to apply these operations such that the resulting array $$$a$$$ is a permutation$$$^{\dagger}$$$ of $$$b$$$. Note that there are no restrictions on the values of the array during the process: elements may become negative or arbitrarily large.</p><p>$$$^{\dagger}$$$An array $$$a$$$ is a permutation of an array $$$b$$$ if $$$a$$$ consists of the elements of $$$b$$$ in arbitrary order. For example, $$$[4,2,3,4]$$$ is a permutation of $$$[3,2,4,4]$$$, while $$$[1,2,2]$$$ is not a permutation of $$$[1,2,3]$$$.</p></div><div class="input-specification"><div class="section-title">Input</div><p>Each test contains multiple test cases. The first line contains the number of test cases $$$t$$$ ($$$1 \le t \le 500$$$). The description of the test cases follows.</p><p>The first line of each test case contains two integers $$$n$$$ and $$$k$$$ ($$$1\le n\le 100$$$, $$$0\le k\le 10^6$$$) — $$$n$$$ is the length of $$$a$$$ and $$$b$$$.</p><p>The second line of each testcase contains $$$n$$$ integers $$$a_1, a_2, \ldots, a_n$$$ ($$$0 \le a_i \le 10^6$$$).</p><p>The third line of each testcase contains $$$n$$$ integers $$$b_1, b_2, \ldots, b_n$$$ ($$$0 \le b_i \le 10^6$$$).</p></div><div class="output-specification"><div class="section-title">Output</div><p>For each test case, print "<span class="tex-font-style-tt">YES</span>" if it is possible to transform $$$a$$$ into a permutation of $$$b$$$, and "<span class="tex-font-style-tt">NO</span>" otherwise.</p><p>You can output the answer in any case (upper or lower). For example, the strings "<span class="tex-font-style-tt">yEs</span>", "<span class="tex-font-style-tt">yes</span>", "<span class="tex-font-style-tt">Yes</span>", and "<span class="tex-font-style-tt">YES</span>" will be recognized as positive responses.</p></div><div class="sample-tests"><div class="section-title">Example</div><div class="sample-test"><div class="input"><div class="title">Input<div title="Copy" data-clipboard-target="#id0029065790803266134" id="id007760915608893408" class="input-output-copier">Copy</div></div><pre data-content="5
-3 4
-1 2 7
-5 3 8
-1 1
-0
-1
-1 1
-1
-0
-6 1
-0 0 0 0 0 0
-1 3 7 15 31 63
-2 1000000
-999999 1
-1000000 1
-" id="id0029065790803266134"><div class="test-example-line test-example-line-even test-example-line-0">5</div><div class="test-example-line test-example-line-odd test-example-line-1">3 4</div><div class="test-example-line test-example-line-odd test-example-line-1">1 2 7</div><div class="test-example-line test-example-line-odd test-example-line-1">5 3 8</div><div class="test-example-line test-example-line-even test-example-line-2">1 1</div><div class="test-example-line test-example-line-even test-example-line-2">0</div><div class="test-example-line test-example-line-even test-example-line-2">1</div><div class="test-example-line test-example-line-odd test-example-line-3">1 1</div><div class="test-example-line test-example-line-odd test-example-line-3">1</div><div class="test-example-line test-example-line-odd test-example-line-3">0</div><div class="test-example-line test-example-line-even test-example-line-4">6 1</div><div class="test-example-line test-example-line-even test-example-line-4">0 0 0 0 0 0</div><div class="test-example-line test-example-line-even test-example-line-4">1 3 7 15 31 63</div><div class="test-example-line test-example-line-odd test-example-line-5">2 1000000</div><div class="test-example-line test-example-line-odd test-example-line-5">999999 1</div><div class="test-example-line test-example-line-odd test-example-line-5">1000000 1</div></pre></div><div class="output"><div class="title">Output<div title="Copy" data-clipboard-target="#id00738523390879083" id="id005860337640118235" class="input-output-copier">Copy</div></div><pre data-content="YES
-YES
-NO
-YES
-YES
-" id="id00738523390879083"><div class="test-example-line test-example-line-odd test-example-line-1">YES</div><div class="test-example-line test-example-line-even test-example-line-2">YES</div><div class="test-example-line test-example-line-odd test-example-line-3">NO</div><div class="test-example-line test-example-line-even test-example-line-4">YES</div><div class="test-example-line test-example-line-odd test-example-line-5">YES</div></pre></div></div></div><div class="note"><div class="section-title">Note</div><p>In the first test case, consider applying the following operations: </p><ul> <li> Apply $$$a[1] := a[1] + 2$$$ </li><li> Apply $$$a[2] := 2 \cdot a[2] + k$$$ </li><li> Apply $$$a[3] := a[3] - 2$$$ </li></ul> As a result of these operations, $$$a$$$ becomes $$$[3, 8, 5]$$$, which is a permutation of $$$[5, 3, 8]$$$.<p>In the second test case, we can apply the operation $$$a[1] := 2\cdot a[1] + k$$$ to make $$$a = [1]$$$.</p><p>In the third test case, we can show that there is no way to make $$$a = [0]$$$.</p></div>
+#include <bits/stdc++.h>
+using namespace std;
+ 
+// ==========================================
+// DATA TYPES
+// ==========================================
+using ll = long long;
+using ull = unsigned long long;
+using ld = long double;
+ 
+using vi = vector<int>;
+using vll = vector<ll>;
+using vs = vector<string>;
+using vc = vector<char>;
+ 
+using pii = pair<int, int>;
+using pll = pair<ll, ll>;
+ 
+using vpii = vector<pii>;
+using vpll = vector<pll>;
+ 
+using vvi = vector<vi>;
+using vvll = vector<vll>;
+ 
+using si = set<int>;
+using sll = set<ll>;
+using usi = unordered_set<int>;
+using usll = unordered_set<ll>;
+ 
+using mii = map<int, int>;
+using mll = map<ll, ll>;
+using umii = unordered_map<int, int>;
+using umll = unordered_map<ll, ll>;
+ 
+using dq = deque<int>;
+using q = queue<int>;
+using st = stack<int>;
+ 
+using maxpq = priority_queue<int>;
+using minpq = priority_queue<int, vi, greater<int>>;
+ 
+// Graph aliases
+using graph = vector<vi>;
+using wgraph = vector<vector<pii>>;
+ 
+// ==========================================
+// CONSTANTS
+// ==========================================
+const int MOD = 1'000'000'007;
+const int MOD2 = 998'244'353;
+const int INF = 1'000'000'000;
+const ll LINF = (1LL << 62);
+const ld EPS = 1e-9;
+const int MAXN = 2e5 + 5;
+ 
+// ==========================================
+// SHORTCUTS
+// ==========================================
+ 
+// Container operations
+#define pb push_back
+#define eb emplace_back
+#define mp make_pair
+#define all(x) (x).begin(), (x).end()
+#define rall(x) (x).rbegin(), (x).rend()
+#define sz(x) ((int)(x).size())
+ 
+// Pair access
+#define fi first
+#define se second
+ 
+// Output
+#define yes cout << "YES
+"
+#define no cout << "NO
+"
+#define nl '
+'
+ 
+// Sorting
+#define SORT(x) sort(all(x))
+#define RSORT(x) sort(rall(x))
+#define REV(x) reverse(all(x))
+ 
+// Min / Max / Sum
+#define MINV(x) (*min_element(all(x)))
+#define MAXV(x) (*max_element(all(x)))
+#define SUM(x) accumulate(all(x), 0LL)
+ 
+// Binary search
+#define LB(x, val) lower_bound(all(x), val)
+#define UB(x, val) upper_bound(all(x), val)
+ 
+// ==========================================
+// LOOP MACROS
+// ==========================================
+ 
+// 0 to n-1
+#define REP(i, n) for (int i = 0; i < (n); ++i)
+ 
+// a to b-1
+#define FOR(i, a, b) for (int i = (a); i < (b); ++i)
+ 
+// a down to b
+#define ROF(i, a, b) for (int i = (a); i >= (b); --i)
+ 
+// ==========================================
+// BIT MANIPULATION
+// ==========================================
+ 
+// Check if kth bit is set (0-indexed)
+#define BIT(x, k) (((x) >> (k)) & 1LL)
+ 
+// Set kth bit
+#define SETBIT(x, k) ((x) |= (1LL << (k)))
+ 
+// Unset kth bit
+#define UNSETBIT(x, k) ((x) &= ~(1LL << (k)))
+ 
+// Toggle kth bit
+#define TOGGLEBIT(x, k) ((x) ^= (1LL << (k)))
+ 
+// ==========================================
+// DEBUGGING
+// ==========================================
+#ifndef ONLINE_JUDGE
+#define debug(x) cerr << #x << " = " << (x) << '
+'
+#define dbg(x) print_vector(x)
+#else
+#define debug(x) ((void)0)
+#define dbg(x) ((void)0)
+#endif
+ 
+// ==========================================
+// MATH UTILITIES
+// ==========================================
+ 
+ll gcdll(ll a, ll b) {
+    return gcd(a, b);
+}
+ 
+ll lcmll(ll a, ll b) {
+    if (a == 0 || b == 0) return 0;
+    return a / gcd(a, b) * b;
+}
+ 
+ll binpow(ll a, ll b, ll mod = MOD) {
+    if (mod <= 0 || b < 0)
+        throw invalid_argument("Invalid binpow arguments");
+ 
+    ll res = 1 % mod;
+    a %= mod;
+ 
+    while (b > 0) {
+        if (b & 1LL)
+            res = (ll)((__int128)res * a % mod);
+ 
+        a = (ll)((__int128)a * a % mod);
+        b >>= 1;
+    }
+ 
+    return res;
+}
+ 
+// ==========================================
+// STRING UTILITIES
+// ==========================================
+ 
+string to_lower(string s) {
+    transform(all(s), s.begin(),
+              [](unsigned char c) { return tolower(c); });
+    return s;
+}
+ 
+string to_upper(string s) {
+    transform(all(s), s.begin(),
+              [](unsigned char c) { return toupper(c); });
+    return s;
+}
+ 
+// ==========================================
+// VECTOR UTILITIES
+// ==========================================
+ 
+template <typename T>
+void print_vector(const vector<T>& v) {
+    for (const auto& x : v)
+        cerr << x << ' ';
+    cerr << '
+';
+}
+ 
+template <typename T>
+void read_vector(vector<T>& v) {
+    for (auto& x : v)
+        cin >> x;
+}
+ 
+// ==========================================
+// SOLVE
+// ==========================================
+void solve() {
+    int n, k;
+    cin >> n >> k;
+    vi a(n), b(n);
+    read_vector(a);
+    read_vector(b);
+    int x =0,  y= 0;
+    REP(i, n) {
+        if (a[i]%2!=k% 2) x++;
+        if (b[i]%2!=k%2) y++;
+    }
+ 
+    if (y<=x) yes;
+    else no;
+}
+ 
+// ==========================================
+// MAIN
+// ==========================================
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+ 
+    int t = 1;
+    cin >> t;
+ 
+    while (t--) {
+        solve();
+    }
+ 
+    return 0;
+}
