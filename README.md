@@ -6,19 +6,21 @@
 
 | Total Problems | Topics |
 |---|---|
-| 12 | 7 |
+| 13 | 9 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [binary search](#binary-search) (1)
+- [binary search](#binary-search) (2)
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (2)
+- [data structures](#data-structures) (1)
 - [greedy](#greedy) (4)
 - [implementation](#implementation) (7)
-- [math](#math) (5)
+- [math](#math) (6)
 - [sortings](#sortings) (7)
+- [two pointers](#two-pointers) (1)
 
 ---
 
@@ -27,6 +29,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 750A | [New Year and Hurry](https://codeforces.com/contest/750/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/750/A%20-%20New%20Year%20and%20Hurry/solution.cpp) |
+| 1538C | [Number of Pairs](https://codeforces.com/contest/1538/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/1538/C%20-%20Number%20of%20Pairs/solution.cpp) |
 
 ### bitmasks
 
@@ -42,6 +45,12 @@
 |---|---------|------------|----------|
 | 750A | [New Year and Hurry](https://codeforces.com/contest/750/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/750/A%20-%20New%20Year%20and%20Hurry/solution.cpp) |
 | 1915B | [Not Quite Latin Square](https://codeforces.com/contest/1915/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/1915/B%20-%20Not%20Quite%20Latin%20Square/solution.cpp) |
+
+### data structures
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1538C | [Number of Pairs](https://codeforces.com/contest/1538/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/1538/C%20-%20Number%20of%20Pairs/solution.cpp) |
 
 ### greedy
 
@@ -70,6 +79,7 @@
 |---|---------|------------|----------|
 | 723A | [The New Year: Meeting Friends](https://codeforces.com/contest/723/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/723/A%20-%20The%20New%20Year%3A%20Meeting%20Friends/solution.cpp) |
 | 750A | [New Year and Hurry](https://codeforces.com/contest/750/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/750/A%20-%20New%20Year%20and%20Hurry/solution.cpp) |
+| 1538C | [Number of Pairs](https://codeforces.com/contest/1538/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/1538/C%20-%20Number%20of%20Pairs/solution.cpp) |
 | 1676B | [Equal Candies](https://codeforces.com/contest/1676/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/1676/B%20-%20Equal%20Candies/solution.cpp) |
 | 2167A | [Square?](https://codeforces.com/contest/2167/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2167/A%20-%20Square%3F/solution.cpp) |
 | 2276A | [Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2276/A%20-%20Perfect%20Sandwiches/solution.cpp) |
@@ -85,6 +95,12 @@
 | 1760A | [Medium Number](https://codeforces.com/contest/1760/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/1760/A%20-%20Medium%20Number/solution.cpp) |
 | 1971A | [My First Sorting Problem](https://codeforces.com/contest/1971/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/1971/A%20-%20My%20First%20Sorting%20Problem/solution.cpp) |
 | 2167A | [Square?](https://codeforces.com/contest/2167/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2167/A%20-%20Square%3F/solution.cpp) |
+
+### two pointers
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1538C | [Number of Pairs](https://codeforces.com/contest/1538/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/1538/C%20-%20Number%20of%20Pairs/solution.cpp) |
 
 ---
 
