@@ -1,30 +1,35 @@
-#include <iostream>
+/*
+*   author: ganesh
+*   date: 10/12/2026
+*/
+ 
+#include <bits/stdc++.h>
 using namespace std;
  
-int main(){
-    int t ;
-    cin >> t ;
-    while(t--){
-        int n ; 
-        cin >> n ;
-        string s ;
-        cin >> s ; 
-        bool found = false ;
-        int cnt = 0 ; 
-        for (int i = 0 ; i < s.size() ;i++){
-            if (s[i]=='.' && s[i+1]=='.' && s[i+2]=='.'&& i+1<n && i+2<n ){
-                found = true ;
-                break;
-            }
-            else {
-                if (s[i]=='.'){
-                    cnt++;
-                }
-            }
-        }
-        if (found) cout << 2 << '
-';
-        else cout << cnt << '
-' ;
+void solve() {
+ 
+    int n ; cin >>  n ; string s; cin >> s ;
+    int d = 0 ; bool f = false ;
+    for (int i = 0 ; i <= (int)s.size()-3 ; i++){
+        if(s[i]=='.' && s[i+1]=='.' && s[i+2]=='.') f=true; 
     }
+    for (char &c : s){
+        if(c=='.') d++; 
+    }
+ 
+    if(f) cout << 2 << '
+'; 
+    else cout << d << '
+' ; 
+ 
 }
+ 
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int t = 1;
+    cin >> t;
+    while(t--) solve();
+    return 0;
+}
+ 
