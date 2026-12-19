@@ -1,136 +1,48 @@
 #include <bits/stdc++.h>
 using namespace std;
  
-// Data types
-using ll = long long;
-using ull = unsigned long long;
-using ld = long double;
+int main(){
+    int a, b ; cin >>a >>  b ;
+    int og = a+b ;
+    int n ; 
+    vector <int> v1 ;
+    vector <int> v2 ;
+    while(a>0){
+        if (a%10!=0){v1.push_back(a%10); a/=10 ;}
+        else a/=10;
+    }
+    while(b>0){
+        if(b%10!=0){v2.push_back(b%10); b/=10 ;}
+        else b/=10; 
+    }
+    reverse(v1.begin(),v1.end()) ;reverse(v2.begin(),v2.end()) ;
+    int x=0,  y=0 ; 
+    for (int i = 0  ; i < v1.size() ; i++){
+        x=x*10+v1[i]; 
+    }
+    for (int i = 0  ; i < v2.size() ; i++){
+        y=y*10+v2[i]; 
+    }
+    n= x+y ;
  
-using vi = vector<int>;
-using vll = vector<ll>;
-using vs = vector<string>;
-using pii = pair<int, int>;
-using pll = pair<ll, ll>;
  
-using vpii = vector<pii>;
-using vvi = vector<vi>;
-using vvll = vector<vll>;
- 
-using si = set<int>;
-using mii = map<int, int>;
-using umii = unordered_map<int, int>;
- 
-// Constants
-const int MOD = 1'000'000'007;
-const int MOD2 = 998'244'353;
-const int INF = 1'000'000'000;
-const ll LINF = (1LL << 62);
- 
-// Shortcuts
-#define pb push_back
-#define eb emplace_back
-#define mp make_pair
-#define all(x) (x).begin(), (x).end()
-#define rall(x) (x).rbegin(), (x).rend()
-#define sz(x) ((int)(x).size())
-#define yes cout << "YES
-"
-#define no cout << "NO
-"
-#define nl '
-'
- 
-// Loop macros
-#define REP(i, n) for (int i = 0; i < (n); ++i)
-#define FOR(i, a, b) for (int i = (a); i < (b); ++i)
-#define ROF(i, a, b) for (int i = (a); i >= (b); --i)
- 
-// Debugging
-#ifndef ONLINE_JUDGE
-#define debug(x) cerr << #x << " = " << (x) << '
-'
-#else
-#define debug(x) ((void)0)
-#endif
- 
-// Math utilities
-ll gcdll(ll a, ll b) {
-    return gcd(a, b);
-}
- 
-ll lcmll(ll a, ll b) {
-    if (a == 0 || b == 0) return 0;
-    return a / gcd(a, b) * b;
-}
- 
-ll binpow(ll a, ll b, ll mod = MOD) {
-    if (mod <= 0 || b < 0)
-        throw invalid_argument("Invalid binpow arguments");
- 
-    ll res = 1 % mod;
-    a %= mod;
- 
-    while (b > 0) {
-        if (b & 1LL)
-            res = (ll)((__int128)res * a % mod);
- 
-        a = (ll)((__int128)a * a % mod);
-        b >>= 1;
+    vector <int> v3 ; 
+    while(og>0){
+        if(og%10!=0){v3.push_back(og%10); og/=10 ;}
+        else og/=10; 
+    }
+    reverse(v3.begin(),v3.end()) ;
+    og = 0  ;
+    for (int i = 0  ; i < v3.size() ; i++){
+        og=og*10+v3[i]; 
     }
  
-    return res;
-}
  
-// Vector utility
-template <typename T>
-void print_vector(const vector<T>& v) {
-    for (const auto& x : v)
-        cerr << x << ' ';
-    cerr << '
-';
-}
  
-// Solve
-void solve() {
-    string a ,b ;
-    cin >> a >> b ;
-    int sum1 = stoi(a)+stoi(b); 
-    for (int i = 0 ; i < a.size() ;i++){
-        if (a[i]=='0'){
-            a.erase(a.begin()+i,a.begin()+i+1);
-            i--;}}
-    for (int i = 0 ; i < b.size() ;i++){
-        if (b[i]=='0'){
-            b.erase(b.begin()+i,b.begin()+i+1);
-            i--;}}
-    if (a.empty()) a = "0";
-    if (b.empty()) b = "0";
-    int x = stoi(a); int y = stoi(b); int sum2 = x+y;
-    string s=to_string(sum1);
-    for (int i = 0 ; i < s.size() ;i++){
-        if (s[i]=='0'){
-            s.erase(s.begin()+i,s.begin()+i+1);
-            i--;
-        }
-    }
-    if (s.empty()) s = "0";
-    sum1 = stoi(s);
-    sum1==sum2 ? cout << "YES
-" : cout << "NO
-";
-}
  
-// Main
-int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
- 
-    int t = 1;
-    // cin >> t;
- 
-    while (t--) {
-        solve();
-    }
- 
-    return 0;
+    if (n==og) cout << "YES
+" ;
+    else cout << "NO
+" ;
+    //cout << og << " " << n ;  
 }
