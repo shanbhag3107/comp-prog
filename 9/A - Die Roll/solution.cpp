@@ -1,44 +1,114 @@
+/*
+*   author: shanbhag
+*   date: 24/12/2026
+*/
+ 
 #include <bits/stdc++.h>
 using namespace std;
  
-int main(){
-    ios::sync_with_stdio(0);
-    cin.tie(0);
-    int a , b ; 
-    cin >> a >> b ; 
-    
+// Data types
+using ll = long long;
  
-    int k = 0 ;
-    int Nr = (6-max(a,b))+1 ; 
-    int Dr= 6 ; 
-    if (Nr==1){
-        Nr=1;
-        Dr=6;
+// Vectors
+using vi = vector<int>;
+using vll = vector<ll>;
+using vc = vector<char>;
+using vs = vector<string>;
+using vd = vector<double>;
+ 
+using vvi = vector<vi>;
+using vvll = vector<vll>;
+using vvc = vector<vc>;
+ 
+// Pairs
+using pii = pair<int,int>;
+using pll = pair<ll,ll>;
+using vpii = vector<pii>;
+using vpll = vector<pll>;
+ 
+// Sets
+using si = set<int>;
+using sll = set<ll>;
+using sc = set<char>;
+using usi = unordered_set<int>;
+using usll = unordered_set<ll>;
+using msi = multiset<int>;
+ 
+// Maps
+using mii = map<int,int>;
+using mll = map<ll,ll>;
+using mci = map<char,int>;
+using umii = unordered_map<int,int>;
+using umll = unordered_map<ll,ll>;
+ 
+// Containers
+using dq = deque<int>;
+using q = queue<int>;
+using st = stack<int>;
+ 
+using maxpq = priority_queue<int>;
+using minpq = priority_queue<int,vi,greater<int>>;
+ 
+// Macros
+#define pb push_back
+#define ppb pop_back
+#define eb emplace_back
+#define mp make_pair
+ 
+#define all(x) (x).begin(), (x).end()
+#define rall(x) (x).rbegin(), (x).rend()
+#define sz(x) ((int)(x).size())
+ 
+#define fi first
+#define se second
+ 
+#define nl '
+'
+#define yes cout << "YES
+"
+#define no cout << "NO
+"
+ 
+// Loops
+#define REP(i,n) for(int i=0;i<(n);i++)
+#define FOR(i,a,b) for(int i=(a);i<(b);i++)
+#define FORR(i,a,b) for(int i=(a);i<=(b);i++)
+#define ROF(i,a,b) for(int i=(a);i>=(b);i--)
+ 
+// Solve
+void solve() {
+ 
+    int a,b ; cin >> a >>b ; 
+    int ch = 6- max(a,b) +1 ;
+    if(ch==1){
+        cout << "1/6
+";
     }
-    else if (Nr == 2){
-            Nr=1;
-            Dr=3;
-    }
-    else if (Nr == 3){
-        Nr=1;
-        Dr=2;
-    }
-    else if (Nr == 4){
-        Nr=2;
-        Dr=3;
-        
-    }
-    else if (Nr == 5){
-        Nr=5;
-        Dr=6;
-    }
-    else {
-        Nr = 6/6 ; 
-        Dr = 6/6;
-    }
+    else if (ch==2)cout << "1/3
+";
+    else if(ch==3)cout << "1/2
+";
+    else if(ch==4) cout << "2/3
+"; 
+    else if(ch==5) cout << "5/6
+"; 
+    else cout << "1/1
+";
  
  
  
-    cout << Nr << "/" << Dr << '
-';  
 }
+ 
+// Main
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+ 
+    int t = 1;
+    // cin >> t;
+ 
+    while(t--) solve();
+ 
+    return 0;
+}
+ 
