@@ -1,13 +1,115 @@
+/*
+*   author: shanbhag
+*   date: 24/12/2026
+*/
+ 
 #include <bits/stdc++.h>
 using namespace std;
  
+// Data types
+using ll = long long;
+ 
+// Vectors
+using vi = vector<int>;
+using vll = vector<ll>;
+using vc = vector<char>;
+using vs = vector<string>;
+using vd = vector<double>;
+ 
+using vvi = vector<vi>;
+using vvll = vector<vll>;
+using vvc = vector<vc>;
+ 
+// Pairs
+using pii = pair<int,int>;
+using pll = pair<ll,ll>;
+using vpii = vector<pii>;
+using vpll = vector<pll>;
+ 
+// Sets
+using si = set<int>;
+using sll = set<ll>;
+using sc = set<char>;
+using usi = unordered_set<int>;
+using usll = unordered_set<ll>;
+using msi = multiset<int>;
+ 
+// Maps
+using mii = map<int,int>;
+using mll = map<ll,ll>;
+using mci = map<char,int>;
+using umii = unordered_map<int,int>;
+using umll = unordered_map<ll,ll>;
+ 
+// Containers
+using dq = deque<int>;
+using q = queue<int>;
+using st = stack<int>;
+ 
+using maxpq = priority_queue<int>;
+using minpq = priority_queue<int,vi,greater<int>>;
+ 
+// Macros
+#define pb push_back
+#define ppb pop_back
+#define eb emplace_back
+#define mp make_pair
+ 
+#define all(x) (x).begin(), (x).end()
+#define rall(x) (x).rbegin(), (x).rend()
+#define sz(x) ((int)(x).size())
+ 
+#define fi first
+#define se second
+ 
+#define nl '
+'
+#define yes cout << "YES
+"
+#define no cout << "NO
+"
+ 
+// Loops
+#define REP(i,n) for(int i=0;i<(n);i++)
+#define FOR(i,a,b) for(int i=(a);i<(b);i++)
+#define FORR(i,a,b) for(int i=(a);i<=(b);i++)
+#define ROF(i,a,b) for(int i=(a);i>=(b);i--)
+ 
+// Solve
+void solve() {
+ 
+    int n ; cin >> n ; 
+    /*
+    1-8
+    2-4
+    3-2
+    4-6
+    5-8
+    6-4
+    7-2
+    8-6
+    9-8*/
+    if(n==0)cout << 1 ;
+    else if(n%4==1) cout << 8 ; 
+    else if(n%4==2) cout << 4 ; 
+    else if(n%4==3) cout << 2 ; 
+    else cout << 6 ; 
+ 
+ 
+ 
+ 
+}
+ 
+// Main
 int main() {
-    int n;
-    cin >> n;
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
  
-    int a[] = {6, 8, 4, 2};
+    int t = 1;
+    // cin >> t;
  
-    cout << (n == 0 ? 1 : a[n % 4]);
+    while(t--) solve();
  
     return 0;
 }
+ 
