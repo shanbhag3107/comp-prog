@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 222 | 26 |
+| 223 | 26 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (4)
-- [Uncategorized](#uncategorized) (13)
+- [Uncategorized](#uncategorized) (14)
 - [binary search](#binary-search) (15)
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (31)
@@ -65,6 +65,7 @@
 | 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.cpp) |
 | 2300B | [Fish Love Bottle](https://codeforces.com/contest/2300/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2300/B%20-%20Fish%20Love%20Bottle/solution.cpp) |
 | 2300C | [Between Neighbors](https://codeforces.com/contest/2300/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2300/C%20-%20Between%20Neighbors/solution.cpp) |
+| 2300D | [As for Me, I Like Myself Very Much](https://codeforces.com/contest/2300/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2300/D%20-%20As%20for%20Me%2C%20I%20Like%20Myself%20Very%20Much/solution.cpp) |
 | 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.cpp) |
 | 2304D | [Ooowl](https://codeforces.com/contest/2304/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2304/D%20-%20Ooowl/solution.cpp) |
 
