@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 221 | 26 |
+| 222 | 26 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (4)
-- [Uncategorized](#uncategorized) (12)
+- [Uncategorized](#uncategorized) (13)
 - [binary search](#binary-search) (15)
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (31)
@@ -64,6 +64,7 @@
 | 2295D | [Big Jumps](https://codeforces.com/contest/2295/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2295/D%20-%20Big%20Jumps/solution.cpp) |
 | 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.cpp) |
 | 2300B | [Fish Love Bottle](https://codeforces.com/contest/2300/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2300/B%20-%20Fish%20Love%20Bottle/solution.cpp) |
+| 2300C | [Between Neighbors](https://codeforces.com/contest/2300/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2300/C%20-%20Between%20Neighbors/solution.cpp) |
 | 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.cpp) |
 | 2304D | [Ooowl](https://codeforces.com/contest/2304/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2304/D%20-%20Ooowl/solution.cpp) |
 
