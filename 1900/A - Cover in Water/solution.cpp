@@ -1,35 +1,33 @@
-/*
-*   author: ganesh
-*   date: 10/12/2026
-*/
+// Problem: A. Cover in Water
+// Contest: Codeforces - Codeforces Round 911 (Div. 2)
+// URL: https://codeforces.com/problemset/problem/1900/A
+// Memory Limit: 256 MB
+// Time Limit: 1000 ms
+// 
+// Powered by CP Editor (https://cpeditor.org)
  
 #include <bits/stdc++.h>
 using namespace std;
  
-void solve() {
- 
-    int n ; cin >>  n ; string s; cin >> s ;
-    int d = 0 ; bool f = false ;
-    for (int i = 0 ; i <= (int)s.size()-3 ; i++){
-        if(s[i]=='.' && s[i+1]=='.' && s[i+2]=='.') f=true; 
-    }
-    for (char &c : s){
-        if(c=='.') d++; 
-    }
- 
-    if(f) cout << 2 << '
+int main(){
+	int t ; cin >> t ; 
+	while(t--){
+		int n ; cin >> n ; string s  ; cin >> s ; 
+		bool f = false;
+		int cnt = 0 ; 
+		for(auto x : s)if(x=='.')cnt++;
+		for(int i = 0 ; i  < n-2 ; i++){
+			if(s[i]=='.' && s[i+1]=='.' && s[i+2]=='.'){
+				f=true ; break;
+			}
+		}
+		cout << (f ? 2 : cnt) << '
 '; 
-    else cout << d << '
-' ; 
- 
+	}
 }
- 
-int main() {
-    ios_base::sync_with_stdio(false);
-    cin.tie(nullptr);
-    int t = 1;
-    cin >> t;
-    while(t--) solve();
-    return 0;
-}
- 
+/*
+[06:32:31] [Compiler] [Compilation has started]
+[06:32:40] [Compiler] [Compilation has finished]
+[06:32:41] [Runner[1]] [Execution has started]
+[06:32:41] [Runner[1]] [Execution for test case #1 has finished in 128ms]
+*/
