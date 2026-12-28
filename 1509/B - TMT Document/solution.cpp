@@ -1,52 +1,57 @@
+/*
+*   author: shanbhag
+*   date: 28/12/2026
+*/
+ 
 #include <bits/stdc++.h>
 using namespace std;
  
-// ==========================================
-// DATA TYPES
-// ==========================================
- 
+// Data types
 using ll = long long;
  
+// Vectors
 using vi = vector<int>;
 using vll = vector<ll>;
-using vs = vector<string>;
 using vc = vector<char>;
- 
-using pii = pair<int, int>;
-using pll = pair<ll, ll>;
- 
-using vpii = vector<pii>;
-using vpll = vector<pll>;
+using vs = vector<string>;
+using vd = vector<double>;
  
 using vvi = vector<vi>;
 using vvll = vector<vll>;
+using vvc = vector<vc>;
  
+// Pairs
+using pii = pair<int,int>;
+using pll = pair<ll,ll>;
+using vpii = vector<pii>;
+using vpll = vector<pll>;
+ 
+// Sets
 using si = set<int>;
 using sll = set<ll>;
+using sc = set<char>;
 using usi = unordered_set<int>;
 using usll = unordered_set<ll>;
+using msi = multiset<int>;
  
-using mii = map<int, int>;
-using mll = map<ll, ll>;
-using umii = unordered_map<int, int>;
-using umll = unordered_map<ll, ll>;
+// Maps
+using mii = map<int,int>;
+using mll = map<ll,ll>;
+using mci = map<char,int>;
+using umii = unordered_map<int,int>;
+using umll = unordered_map<ll,ll>;
  
+// Containers
 using dq = deque<int>;
 using q = queue<int>;
 using st = stack<int>;
  
 using maxpq = priority_queue<int>;
-using minpq = priority_queue<int, vi, greater<int>>;
+using minpq = priority_queue<int,vi,greater<int>>;
  
-using graph = vector<vi>;
-using wgraph = vector<vector<pii>>;
- 
-// ==========================================
-// SHORTCUTS
-// ==========================================
- 
-// Container operations
+// Macros
 #define pb push_back
+#define ppb pop_back
 #define eb emplace_back
 #define mp make_pair
  
@@ -54,230 +59,75 @@ using wgraph = vector<vector<pii>>;
 #define rall(x) (x).rbegin(), (x).rend()
 #define sz(x) ((int)(x).size())
  
-// Pair access
 #define fi first
 #define se second
  
-// Output
+#define nl '
+'
 #define yes cout << "YES
 "
 #define no cout << "NO
 "
-#define nl '
-'
  
-// Sorting
-#define SORT(x) sort(all(x))
-#define RSORT(x) sort(rall(x))
-#define REV(x) reverse(all(x))
+// Loops
+#define REP(i,n) for(int i=0;i<(n);i++)
+#define FOR(i,a,b) for(int i=(a);i<(b);i++)
+#define FORR(i,a,b) for(int i=(a);i<=(b);i++)
+#define ROF(i,a,b) for(int i=(a);i>=(b);i--)
  
-// Min / Max / Sum
-#define MINV(x) (*min_element(all(x)))
-#define MAXV(x) (*max_element(all(x)))
-#define SUM(x) accumulate(all(x), 0LL)
-// ==========================================
-// CUSTOM SORTING 
-// ==========================================
-// second greatest , first greatest
-struct cmp1{
-    bool operator()(pair<int,int> a , pair<int,int> b){
-        if(a.first!=b.first)
-            return a.second>b.second;
-        return a.first>b.first; 
-    }
-};
-// second greatest , first smallest
-struct cmp2{
-    bool operator()(pair<int,int> a , pair<int,int> b){
-        if(a.first!=b.first)
-            return a.second>b.second;
-        return a.first<b.first; 
-    }
-};
-// second smallest , first smallest (normal sort)
-struct cmp3{
-    bool operator()(pair<int,int> a , pair<int,int> b){
-        if(a.first!=b.first)
-            return a.second<b.second;
-        return a.first<b.first; 
-    }
-};
-// second smallest , first greatest
-struct cmp4{
-    bool operator()(pair<int,int> a , pair<int,int> b){
-        if(a.first!=b.first)
-            return a.second<b.second;
-        return a.first>b.first; 
-    }
-};
- 
-// ==========================================
-// SORTING MACROS
-// ==========================================
- 
-void bubblesort(vi &arr){
-    int n = arr.size();
-    for(int i = 0 ; i < n-1 ; i++){
-        bool swapped = false ; 
-        for(int j = 0 ; j < n-i-1 ;j++){
-            if(arr[j+1]<arr[j]) {
-                // arr[j+1] < arr[j] - ascending order 
-                // arr[j+1] > arr[j]  - descending order
-                swap(arr[j],arr[j+1]);
-                swapped = true;
-            }
-        }
-        if(!swapped) break;
-    }
-}
- 
-void selectionsort(vi &arr){
-    int n=arr.size();
-    for(int i = 0 ; i < n ; i++){
-        int mnindex = i;
-        for(int j = i+1 ; j  < n ;j++){
-            if(arr[j]<arr[mnindex]) mnindex=j;
-            // ascending - arr[j] < arr[mnindex]
-            // descending - arr[j] > arr[mnindex]
-        }
-        if(mnindex!=i) swap(arr[i],arr[mnindex]);
-    }
-}
- 
-void insertionsort(vi &arr){
-    int n = arr.size();
-    for(int i = 0 ; i  < n ; i++){
-        int key=arr[i];
-        int j = i-1;
-        while(j>=0 && arr[j]>key){
-            // ascending - j>=0 && arr[j]>key
-            // descending - j>=0 && arr[j]<key
-            arr[j+1]=arr[j];
-            j--;
-        }
-        arr[j+1]=key;
-    }
-}
- 
-void mergesort(){
- 
-}
- 
-// ==========================================
-// SEARCH MACROS
-// ==========================================
- 
-int linearsearch(vi &arr,ll target){
-    int n = arr.size();
-    for(int i = 0 ; i < n ; i++){
-        if(arr[i]==target){
-            return i; 
-        }
-    }
-    return -1; 
-}
- 
-int binarysearch(vi &arr,ll target){
-    int n = arr.size();
-    sort(arr.begin(),arr.end()); 
-    int low=0;
-    int high = n-1;
-    while(low<=high){
-        ll mid = (high+low)/2;
-        if(arr[mid]==target){
-            return mid;
-        }
-        else if(arr[mid]<target){
-            low=mid+1;
-        }
-        else high=mid-1;
-    }
-    return -1;
-}
- 
-// Lower Bound
-void lb(vi &v, int target){
-    sort(v.begin(),v.end());
-    auto it = lower_bound(v.begin(),v.end(),target);
-    if(it != v.end()) cout << *it << '
-';
-    else cout << -1 << '
-';
-}
- 
-// Upper Bound
-void ub(vi &v, int target){
-    sort(v.begin(), v.end());
-    auto it = upper_bound(v.begin(), v.end(), target);
-    if(it != v.end()) cout << *it << '
-';
-    else cout << -1 << '
-';
-}
- 
-// ==========================================
-// LOOP MACROS
-// ==========================================
- 
-#define REP(i, n) for (int i = 0; i < (n); ++i)
-#define FOR(i, a, b) for (int i = (a); i < (b); ++i)
-#define FORR(i, a, b) for (int i = (a); i <= (b); ++i)
-#define ROF(i, a, b) for (int i = (a); i >= (b); --i)
- 
-// ==========================================
-// SOLVE
-// ==========================================
- 
+// Solve
 void solve() {
-    int n;cin >> n;
-    string s;cin >> s;
-    int t = 0, m = 0;
-    for (char c : s){
-        if (c == 'T') t++;
-        else m++;
-    }
-    if (t!=2*m){
-        no;
-        return;
-    }
-    int cnt = 0;
-    // Left to right check for T's
-    for (char c : s){
-        if (c=='T') cnt++;
-        else cnt--;
  
-        if (cnt<0){
-            no;
-            return;
-        }
+    int n ; cin>> n; string s ; cin >> s; 
+    int cntT = 0 , cntM=0 , T=0; 
+    for(auto x : s) {
+        if (x=='T')cntT++;
+        else cntM++;
     }
-    cnt = 0;
-    // Right to left check for T's
-    for (int i =n - 1; i >= 0; i--){
-        if (s[i]=='T') cnt++;
-        else cnt--;
-        if (cnt<0){
-            no;
-            return;
+    if(cntT!=cntM*2){
+        no; return; 
+    }
+    bool f  = false;
+    for(auto x : s){
+        if(T<0){
+            no ; return ;
         }
+ 
+        if(x=='T')T++;
+        else {
+            if(T!=0)T--;
+    }
+}
+    if(T!=cntM){
+        no;return;
+    }
+    T=0;
+    for(int i = n-1 ; i >=0 ; i--){
+ 
+        if(T<0){
+            no ; return ;
+        }
+        if(s[i]=='T')T++;
+        else T--;
+    }
+    if(T!=cntM){
+        no; return;
     }
     yes;
+ 
+ 
 }
  
-// ==========================================
-// MAIN
-// ==========================================
- 
+// Main
 int main() {
-    ios::sync_with_stdio(false);
+    ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
  
     int t = 1;
     cin >> t;
  
-    while (t--) {
-        solve();
-    }
+    while(t--) solve();
  
     return 0;
 }
+ 
