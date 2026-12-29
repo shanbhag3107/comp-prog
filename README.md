@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 224 | 26 |
+| 225 | 26 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (4)
-- [Uncategorized](#uncategorized) (15)
+- [Uncategorized](#uncategorized) (16)
 - [binary search](#binary-search) (15)
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (31)
@@ -66,6 +66,7 @@
 | 2300B | [Fish Love Bottle](https://codeforces.com/contest/2300/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2300/B%20-%20Fish%20Love%20Bottle/solution.cpp) |
 | 2300C | [Between Neighbors](https://codeforces.com/contest/2300/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2300/C%20-%20Between%20Neighbors/solution.cpp) |
 | 2300D | [As for Me, I Like Myself Very Much](https://codeforces.com/contest/2300/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2300/D%20-%20As%20for%20Me%2C%20I%20Like%20Myself%20Very%20Much/solution.cpp) |
+| 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.cpp) |
 | 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.cpp) |
 | 2304D | [Ooowl](https://codeforces.com/contest/2304/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/2304/D%20-%20Ooowl/solution.cpp) |
 | 104683C | [Yet Another ÷2 or +1 Problem](https://codeforces.com/contest/104683/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/shanbhag3107/comp-prog/blob/HEAD/104683/C%20-%20Yet%20Another%20%C3%B72%20or%20%2B1%20Problem/solution.cpp) |
