@@ -85,27 +85,22 @@ using minpq = priority_queue<int,vi,greater<int>>;
  
 // Solve
 void solve() {
- 
-    int n ; cin >> n ; 
-    int arr[n];REP(i,n) cin >> arr[i];
- 
-    int orz = arr[0];
-    int sp=INT_MAX ; 
-    int cnt = 0 ; 
-    REP(i,n){
-        if(arr[i]==orz) cnt++;
+    int n; cin >> n;
+    int orz; cin >> orz;
+    int sp = INT_MAX;
+    int cnt = 1;
+    FOR(i, 1, n) {
+        int x; cin >> x; 
+        if (x == orz) cnt++;
         else {
-            sp = min(sp,cnt);
-            cnt=0;
+            sp = min(sp, cnt);
+            cnt = 0;
         }
-        //if(i==n-1 && cnt!=0) sp=min(sp,cnt);
     }
-    //if(sp==INT_MAX) sp=-1;
     if (sp == INT_MAX) sp = -1;
     else sp = min(sp, cnt);
     cout << sp << '
-'; 
- 
+';
 }
  
 // Main
@@ -122,8 +117,8 @@ int main() {
 }
  
 /*
-[07:37:17] [Compiler] [Compilation has started]
-[07:37:24] [Compiler] [Compilation has finished]
-[07:37:24] [Runner[1]] [Execution has started]
-[07:37:24] [Runner[1]] [Execution for test case #1 has finished in 140ms]
+[07:49:25] [Compiler] [Compilation has started]
+[07:49:31] [Compiler] [Compilation has finished]
+[07:49:32] [Runner[1]] [Execution has started]
+[07:49:32] [Runner[1]] [Execution for test case #1 has finished in 121ms]
 */
