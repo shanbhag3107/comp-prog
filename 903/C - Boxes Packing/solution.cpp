@@ -1,3 +1,8 @@
+/*
+*   author: shanbhag
+*   date: 01/01/2027
+*/
+ 
 #include <bits/stdc++.h>
 using namespace std;
  
@@ -73,24 +78,19 @@ using minpq = priority_queue<int,vi,greater<int>>;
 // Solve
 void solve() {
  
-    int n ; cin >> n ;
-    vi v(n);
-    unordered_map <int,int> freq;
- 
-    
-    REP(i,n) cin >> v[i] ;
-    for (auto x : v) freq[x]++;
-    int mx = 0;
-    int ans;
- 
-    for(auto x : freq) {
-        if(x.second > mx) {
-            mx = x.second;
-            ans = x.first;
-        }
+    int n ; cin >>  n ; 
+    int arr[n] ; 
+    map <int,int> mp ;
+    REP(i,n){
+        cin >> arr[i];
+        mp[arr[i]]++;
+    }
+    int mx = 0 ; 
+    for(auto y : mp){
+        if(y.se > mx) mx=y.se ;
     }
     cout << mx << '
-' ;
+'; 
  
 }
  
