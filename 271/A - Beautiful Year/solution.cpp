@@ -1,3 +1,8 @@
+/*
+*   author: shanbhag
+*   date: 01/01/2027
+*/
+ 
 #include <bits/stdc++.h>
 using namespace std;
  
@@ -71,27 +76,28 @@ using minpq = priority_queue<int,vi,greater<int>>;
 #define ROF(i,a,b) for(int i=(a);i>=(b);i--)
  
 // Solve
+int dgts(int n){
+    set<int> st ; 
+    while(n>0){
+        st.insert(n%10);
+        n/=10;
+    }
+    return st.size() ;
+}
+ 
 void solve() {
  
-    int n; cin >> n; 
-    bool f = false; 
+    int x; cin >>x; 
+    bool f = false;
     while(!f){
-        n++;
-        int ans=n;
-        int run = n ; 
-        set <int> st;
-        while(run>0){
-            int a = run%10;
-            st.insert(a);
-            run/=10;
-        }
-        if(st.size()==4){
-            cout << ans << '
-';
-            f=true;
-            return;
+        x++;
+        int a = dgts(x);
+        if(a==4){
+            cout << x << '
+' ; return ;
         }
     }
+ 
 }
  
 // Main
