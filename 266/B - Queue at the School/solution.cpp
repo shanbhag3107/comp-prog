@@ -1,3 +1,8 @@
+/*
+*   author: shanbhag
+*   date: 01/01/2027
+*/
+ 
 #include <bits/stdc++.h>
 using namespace std;
  
@@ -73,18 +78,17 @@ using minpq = priority_queue<int,vi,greater<int>>;
 // Solve
 void solve() {
  
-    int n; cin >> n;
-    int a;cin>>a;
-    string s;cin>>s;
-    while(a--){
-       REP(i,s.size()-1){
-        if(s[i]=='B' && s[i+1]=='G'){
-            swap(s[i],s[i+1]);
-            i++;
+    int n , x ; cin >> n >> x ; 
+    string s ; cin >> s ;
+    while(x--){
+        for (int i = 0 ; i < n-1 ; i++){
+            if(s[i]=='B' && s[i+1]=='G') {
+                swap(s[i],s[i+1]);i++;
+            }
         }
-       } 
     }
-    cout << s << nl;
+    cout << s << '
+' ;
  
 }
  
