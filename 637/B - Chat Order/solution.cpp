@@ -1,3 +1,16 @@
+// Problem: B. Chat Order
+// Contest: Codeforces - VK Cup 2016 - Qualification Round 1
+// URL: https://codeforces.com/problemset/problem/637/B
+// Memory Limit: 256 MB
+// Time Limit: 3000 ms
+// 
+// Powered by CP Editor (https://cpeditor.org)
+ 
+/*
+*   author: shanbhag
+*   date: 02/01/2027
+*/
+ 
 #include <bits/stdc++.h>
 using namespace std;
  
@@ -71,28 +84,30 @@ using minpq = priority_queue<int,vi,greater<int>>;
 #define ROF(i,a,b) for(int i=(a);i>=(b);i--)
  
 // Solve
+ 
+struct cmp{
+   bool operator()(pair<string,int> a , pair<string,int> b){
+      /*if(a.se>b.se)*/ return a.se>b.se ;
+      //return 
+   }
+};
 void solve() {
  
-    int n ; cin >> n ; 
-    vs v;
-    while(n--){
-        string a ; cin >> a;
-        v.pb(a);
+    int n ; cin >> n;
+    map <string,int> mp ;
+    for(int i = 1 ; i <= n ; i++){
+      string a ; cin >> a ; 
+      mp[a]=i;
     }
-    reverse(v.begin(),v.end()) ;
-    vs ans ; 
-    unordered_set<string> st;
- 
-    for (int i = 0; i < v.size(); i++) {
-        if (st.insert(v[i]).second) {
-            ans.pb(v[i]);
-        }
+    vector <pair<string,int>> v ;
+    for (auto  y : mp){
+      v.push_back({y.fi,y.se}) ;
     }
-    REP(i,ans.size()){
-        cout << ans[i] << '
+    sort(v.begin(),v.end(),cmp()) ;
+    for(auto y : v){
+      cout << y.fi << '
 ' ;
     }
- 
 }
  
 // Main
@@ -108,3 +123,11 @@ int main() {
     return 0;
 }
  
+/*
+[06:05:33] [Compiler] [Compilation has started]
+[06:05:42] [Compiler] [Compilation has finished]
+[06:05:43] [Runner[1]] [Execution has started]
+[06:05:43] [Runner[2]] [Execution has started]
+[06:05:43] [Runner[1]] [Execution for test case #1 has finished in 106ms]
+[06:05:43] [Runner[2]] [Execution for test case #2 has finished in 85ms]
+*/
