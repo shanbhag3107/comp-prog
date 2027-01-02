@@ -1,11 +1,3 @@
-// Problem: B. Make Them Odd
-// Contest: Codeforces - Codeforces Round 606 (Div. 2, based on Technocup 2020 Elimination Round 4)
-// URL: https://codeforces.com/problemset/problem/1277/B
-// Memory Limit: 256 MB
-// Time Limit: 3000 ms
-// 
-// Powered by CP Editor (https://cpeditor.org)
- 
 /*
 *   author: shanbhag
 *   date: 02/01/2027
@@ -89,7 +81,7 @@ void solve() {
     int n ; cin >> n ; 
     int arr[n] ; 
     REP(i,n) cin >> arr[i]; 
-    sort(arr,arr+n,greater<int>()) ;
+    //sort(arr,arr+n,greater<int>()) ;
     set <int > st ; 
     REP(i,n){
       while(arr[i]>0){
@@ -118,11 +110,3 @@ int main() {
     return 0;
 }
  
-/*
-[06:48:25] [Compiler] [Compilation has started]
-[06:48:31] [Compiler] [Compilation has finished]
-[06:48:31] [Runner[1]] [Execution has started]
-[06:48:31] [Runner[2]] [Execution has started]
-[06:48:31] [Runner[1]] [Execution for test case #1 has finished in 106ms]
-[06:48:31] [Runner[2]] [Execution for test case #2 has finished in 91ms]
-*/
